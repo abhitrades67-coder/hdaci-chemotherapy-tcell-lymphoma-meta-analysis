@@ -1,0 +1,41 @@
+curve,study_id,study_label,design,outcome,arm,n
+rochop_PFS_hdaci,rochop,Ro-CHOP (Bachy 2022; Camus 2024),RCT,PFS,HDAC inhibitor,211
+rochop_PFS_control,rochop,Ro-CHOP (Bachy 2022; Camus 2024),RCT,PFS,control,210
+rochop_OS_hdaci,rochop,Ro-CHOP (Bachy 2022; Camus 2024),RCT,OS,HDAC inhibitor,211
+rochop_OS_control,rochop,Ro-CHOP (Bachy 2022; Camus 2024),RCT,OS,control,210
+chai2022_PFS_hdaci,chai2022,Chai 2022,RCT,PFS,HDAC inhibitor,37
+chai2022_PFS_control,chai2022,Chai 2022,RCT,PFS,control,37
+chai2022_OS_hdaci,chai2022,Chai 2022,RCT,OS,HDAC inhibitor,37
+chai2022_OS_control,chai2022,Chai 2022,RCT,OS,control,37
+jia2024_PFS_hdaci,jia2024,Jia 2024,NRSI,PFS,HDAC inhibitor,32
+jia2024_PFS_control,jia2024,Jia 2024,NRSI,PFS,control,38
+jia2024_OS_hdaci,jia2024,Jia 2024,NRSI,OS,HDAC inhibitor,32
+jia2024_OS_control,jia2024,Jia 2024,NRSI,OS,control,38
+wangj2022_PFS_hdaci,wangj2022,Wang J 2022,NRSI,PFS,HDAC inhibitor,31
+wangj2022_PFS_control,wangj2022,Wang J 2022,NRSI,PFS,control,73
+wangj2022_OS_hdaci,wangj2022,Wang J 2022,NRSI,OS,HDAC inhibitor,31
+wangj2022_OS_control,wangj2022,Wang J 2022,NRSI,OS,control,73
+wangj2021_PFS_hdaci,wangj2021,Wang J 2021,NRSI,PFS,HDAC inhibitor,37
+wangj2021_PFS_control,wangj2021,Wang J 2021,NRSI,PFS,control,42
+wangj2021_OS_hdaci,wangj2021,Wang J 2021,NRSI,OS,HDAC inhibitor,37
+wangj2021_OS_control,wangj2021,Wang J 2021,NRSI,OS,control,42
+wangx2026_PFS_hdaci,wangx2026,Wang X 2026,NRSI,PFS,HDAC inhibitor,95
+wangx2026_PFS_control,wangx2026,Wang X 2026,NRSI,PFS,control,60
+wangx2026_OS_hdaci,wangx2026,Wang X 2026,NRSI,OS,HDAC inhibitor,95
+wangx2026_OS_control,wangx2026,Wang X 2026,NRSI,OS,control,60
+zong2024_PFS_hdaci,zong2024,Zong 2024,NRSI,PFS,HDAC inhibitor,33
+zong2024_PFS_control,zong2024,Zong 2024,NRSI,PFS,control,33
+zong2024_OS_hdaci,zong2024,Zong 2024,NRSI,OS,HDAC inhibitor,33
+zong2024_OS_control,zong2024,Zong 2024,NRSI,OS,control,33
+weic2023_PFS_hdaci,weic2023,Wei C 2023,NRSI,PFS,HDAC inhibitor,33
+weic2023_PFS_control,weic2023,Wei C 2023,NRSI,PFS,control,33
+weic2023_OS_hdaci,weic2023,Wei C 2023,NRSI,OS,HDAC inhibitor,33
+weic2023_OS_control,weic2023,Wei C 2023,NRSI,OS,control,33
+wangw2024_PFS_hdaci,wangw2024,Wang W 2024 (maintenance),NRSI,PFS,HDAC inhibitor,44
+wangw2024_PFS_control,wangw2024,Wang W 2024 (maintenance),NRSI,PFS,control,26
+wangw2024_OS_hdaci,wangw2024,Wang W 2024 (maintenance),NRSI,OS,HDAC inhibitor,44
+wangw2024_OS_control,wangw2024,Wang W 2024 (maintenance),NRSI,OS,control,26
+liuh2020_PFS_hdaci,liuh2020,Liu H 2020 (maintenance),NRSI,PFS,HDAC inhibitor,23
+liuh2020_PFS_control,liuh2020,Liu H 2020 (maintenance),NRSI,PFS,control,26
+liuh2020_OS_hdaci,liuh2020,Liu H 2020 (maintenance),NRSI,OS,HDAC inhibitor,23
+liuh2020_OS_control,liuh2020,Liu H 2020 (maintenance),NRSI,OS,control,26

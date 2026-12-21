@@ -1,0 +1,22 @@
+study_id,study_label,design,control,line,tfh,agent,backbone,hypomethylating_agent,region,non_english,conference_abstract,add_on_design,risk_of_bias,enrolled_under_18
+rochop,Ro-CHOP (Bachy 2022; Camus 2024),RCT,randomized,1L,MIXED,romidepsin,CHOP-like,N,Other,N,N,Y,Some concerns,N
+chai2022,Chai 2022,RCT,randomized,1L,NONTFH,chidamide,platinum-gemcitabine,N,China,N,N,N,Some concerns,N
+wangj2021,Wang J 2021,NRSI,concurrent,RR,MIXED,chidamide,unclear,N,China,N,N,N,Critical,N
+zong2024,Zong 2024,NRSI,historical,1L,TFH,chidamide,CHOP-like,N,China,N,N,Y,Critical,N
+wangx2026,Wang X 2026,NRSI,concurrent,1L,TFH,chidamide,CHOP-like,N,China,N,N,N,Serious,N
+gu2024,Gu 2024,NRSI,concurrent,1L,TFH,chidamide,CHOP-like,N,China,N,N,N,Serious,N
+weic2023,Wei C 2023,NRSI,PSM,1L,MIXED,chidamide,CHOEP,N,China,N,N,Y,Serious,N
+wangj2022,Wang J 2022,NRSI,concurrent,1L,MIXED,chidamide,CHOP-like,N,China,N,N,N,Serious,N
+xiang2025,Xiang 2025,NRSI,concurrent,1L,TFH,chidamide,CHOP-like,N,China,N,N,N,Serious,N
+hug2025,Hu G 2025,NRSI,concurrent,1L,NONTFH,chidamide,CHOP-like,N,China,N,N,N,Critical,N
+chenh2023,Chen H 2023,NRSI,concurrent,1L,MIXED,chidamide,CHOP-like,N,China,N,N,Y,Critical,N
+weic2026,Wei C 2026 (AC-CHOP),NRSI,concurrent,1L,MIXED,chidamide,CHOP-like,Y,China,N,N,Y,Serious,N
+jiang2025,Jiang 2025,NRSI,concurrent,1L,MIXED,chidamide,CHOP-like,N,China,Y,N,Y,Critical,N
+yinx2023,Yin X 2023,NRSI,concurrent,1L,MIXED,chidamide,unclear,N,China,Y,N,N,Critical,N
+zhangc2024,Zhang C 2024,NRSI,concurrent,MIXED,TFH,chidamide,unclear,N,China,N,N,N,Critical,N
+jia2024,Jia 2024,NRSI,concurrent,1L,MIXED,chidamide,CHOP-like,N,China,N,N,N,Critical,Y
+zhu2022,Zhu 2022 (maintenance),NRSI,PSM,MAINT,MIXED,chidamide,unclear,N,China,N,Y,Y,Serious,N
+hum2021,Hu M 2021,NRSI,concurrent,1L,MIXED,chidamide,CHOP-like,N,China,N,Y,Y,Critical,Y
+wangw2024,Wang W 2024 (maintenance),NRSI,concurrent,MAINT,MIXED,chidamide,CHOEP,N,China,N,N,Y,Serious,N
+xiac2026,Xia C 2026,NRSI,PSM,1L,TFH,chidamide,CHOP-like,Y,China,N,Y,N,Serious,N
+liuh2020,Liu H 2020 (maintenance),NRSI,concurrent,MAINT,MIXED,chidamide,CHOP-like,N,China,Y,N,Y,Serious,N

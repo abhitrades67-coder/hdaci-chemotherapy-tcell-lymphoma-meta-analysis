@@ -1,0 +1,96 @@
+study_id,outcome,use,type,stratum,p_value,p_is_upper_bound,events,direction,hr,hr_lower,hr_upper,hr_inverted,events_hdaci,n_hdaci,events_control,n_control,source
+rochop,PFS,primary,hazard_ratio,,,,,,0.79,0.62,1.005,N,,211,,210,"reported, final analysis"
+rochop,OS,primary,hazard_ratio,,,,,,0.88,0.68,1.14,N,,211,,210,"reported, final analysis"
+rochop,PFS_TFH,primary,hazard_ratio,,,,,,0.703,0.502,0.985,N,,103,,98,"reported, centrally reviewed TFH subgroup (exploratory)"
+chai2022,PFS,primary,p_value,,0.821,N,24.272,-1,,,,,,37,,37,events from 5-year progression-free survival
+chai2022,OS,primary,p_value,,0.388,N,11,-1,,,,,,37,,37,reported deaths
+wangj2021,PFS,primary,p_value,,0.079,N,61.65,-1,,,,,,37,,42,events from 1-year progression-free survival
+wangj2021,OS,primary,p_value,,0.774,N,30.49,0,,,,,,37,,42,"events from 1-year overall survival; medians and 1-year survival point in opposite directions, so no effect is assumed"
+zong2024,PFS,primary,p_value,,0.08,N,39.93,-1,,,,,,33,,33,events from 2-year progression-free survival
+zong2024,OS,primary,hazard_ratio,,,,,,0.27,0.11,0.67,N,,33,,33,"reported, multivariable Cox model (transplantation, age, IPI)"
+wangx2026,PFS,primary,hazard_ratio,EBER-positive,,,,,0.537,0.345,0.834,N,,95,,60,"reported by Epstein-Barr virus status, univariable; strata combined by inverse variance"
+wangx2026,PFS,primary,hazard_ratio,EBER-negative,,,,,0.924,0.423,2.019,N,,95,,60,"reported by Epstein-Barr virus status, univariable; strata combined by inverse variance"
+wangx2026,OS,primary,hazard_ratio,EBER-positive,,,,,0.525,0.311,0.886,N,,95,,60,"reported by Epstein-Barr virus status, univariable; strata combined by inverse variance"
+wangx2026,OS,primary,hazard_ratio,EBER-negative,,,,,0.979,0.414,2.315,N,,95,,60,"reported by Epstein-Barr virus status, univariable; strata combined by inverse variance"
+gu2024,PFS,overlap,hazard_ratio,,,,,,0.554,0.311,0.987,N,,51,,35,"reported, multivariable Cox model (treatment, B symptoms, platelets)"
+gu2024,OS,overlap,hazard_ratio,,,,,,0.63,0.296,1.342,N,,51,,35,"reported, univariable Cox model"
+weic2023,PFS,primary,p_value,,0.905,N,43.725,0,,,,,,33,,33,"events from 3-year progression-free survival; medians and 3-year survival point in opposite directions, so no effect is assumed"
+weic2023,OS,primary,p_value,,0.359,N,31.053,-1,,,,,,33,,33,events from 3-year overall survival
+wangj2022,PFS,primary,hazard_ratio,,,,,,1.881,1.015,3.487,Y,,31,,73,"reported, multivariable Cox model, chemotherapy plus chidamide as reference; inverted"
+wangj2022,OS,primary,p_value,,0.212,N,28.198,-1,,,,,,31,,73,events from 1-year overall survival
+jiang2025,PFS,primary,p_value,,0.032,N,22,-1,,,,,,20,,24,events taken as half of each arm
+jiang2025,OS,primary,p_value,,0.004,N,22,-1,,,,,,20,,24,events taken as half of each arm
+yinx2023,PFS,primary,p_value,,0.05,Y,47.175,-1,,,,,,37,,111,events from 1-year progression-free survival; P < 0.05 used at 0.05
+yinx2023,OS,primary,p_value,,0.05,Y,38.48,-1,,,,,,37,,111,events from 1-year overall survival; P < 0.05 used at 0.05
+xiang2025,PFS,primary,hazard_ratio,,,,,,1.027,0.673,1.565,N,,51,,89,"reported in the preprint, univariable Cox model"
+xiang2025,OS,primary,hazard_ratio,,,,,,1.332,0.783,2.264,N,,51,,89,"reported in the preprint, univariable Cox model"
+hug2025,PFS,primary,hazard_ratio,,,,,,1.6,0.36,7.18,N,,7,,8,"reported, univariable Cox model"
+weic2026,PFS,primary,hazard_ratio,,,,,,0.69,0.43,1.1,N,,84,,44,"reported, unstratified Cox model"
+weic2026,OS,primary,hazard_ratio,,,,,,0.55,0.32,0.96,N,,84,,44,"reported, unstratified Cox model"
+wangw2024,PFS,primary,p_value,,0.01,N,21.604,-1,,,,,,44,,26,events from 3-year progression-free survival
+wangw2024,OS,primary,p_value,,0.041,N,16.508,-1,,,,,,44,,26,events from 2-year overall survival
+zhu2022,PFS,primary,p_value,,0.01,Y,26.7,-1,,,,,,25,,25,events from 2-year progression-free survival; P < 0.01 used at 0.01
+zhu2022,OS,primary,p_value,,0.01,Y,11.35,-1,,,,,,25,,25,events from 2-year overall survival; P < 0.01 used at 0.01
+liuh2020,PFS,primary,p_value,,0.014,N,28.181,-1,,,,,,23,,26,events from 2-year progression-free survival
+liuh2020,OS,primary,p_value,,0.017,N,24.23,-1,,,,,,23,,26,events from 2-year overall survival
+hum2021,PFS,primary,p_value,,0.255,N,41,-1,,,,,,39,,43,events taken as half of each arm
+jia2024,PFS,primary,p_value,,0.31,N,44,-1,,,,,,32,,38,events counted in the data reconstructed from the published curves
+jia2024,OS,primary,p_value,,0.28,N,32,-1,,,,,,32,,38,events counted in the data reconstructed from the published curves
+xiac2026,PFS,primary,hazard_ratio,,,,,,0.45,0.21,0.97,N,,29,,29,"reported, univariable Cox model in 29 matched pairs"
+xiac2026,OS,primary,hazard_ratio,,,,,,0.47,0.19,1.19,N,,29,,29,"reported, univariable Cox model in 29 matched pairs"
+rochop,CR,primary,counts,,,,,,,,,,87,211,78,210,counts
+zong2024,CR,primary,counts,,,,,,,,,,24,33,14,33,counts
+weic2023,CR,primary,counts,,,,,,,,,,18,32,8,31,counts
+wangx2026,CR,primary,counts,,,,,,,,,,57,95,23,60,counts
+wangj2022,CR,primary,counts,,,,,,,,,,17,31,35,73,counts
+xiang2025,CR,primary,counts,,,,,,,,,,11,51,25,89,counts
+hug2025,CR,primary,counts,,,,,,,,,,4,7,5,8,counts
+chenh2023,CR,primary,counts,,,,,,,,,,6,9,21,94,counts
+weic2026,CR,primary,counts,,,,,,,,,,40,84,16,44,counts
+hum2021,CR,primary,counts,,,,,,,,,,24,39,18,43,counts
+chai2022,CR,primary,counts,,,,,,,,,,31,37,29,37,counts
+wangj2021,CR,primary,counts,,,,,,,,,,7,37,7,42,counts
+jia2024,CR,primary,counts,,,,,,,,,,7,32,25,86,counts
+gu2024,CR,overlap,counts,,,,,,,,,,31,51,15,35,counts
+rochop,ORR,primary,counts,,,,,,,,,,133,211,127,210,counts
+chai2022,ORR,primary,counts,,,,,,,,,,32,37,29,37,counts
+zong2024,ORR,primary,counts,,,,,,,,,,27,33,21,33,counts
+weic2023,ORR,primary,counts,,,,,,,,,,22,32,17,31,counts
+gu2024,ORR,primary,counts,,,,,,,,,,43,51,21,35,counts
+wangj2022,ORR,primary,counts,,,,,,,,,,24,31,53,73,counts
+xiang2025,ORR,primary,counts,,,,,,,,,,23,51,47,89,counts
+hug2025,ORR,primary,counts,,,,,,,,,,6,7,7,8,counts
+chenh2023,ORR,primary,counts,,,,,,,,,,9,9,57,94,counts
+weic2026,ORR,primary,counts,,,,,,,,,,51,84,24,44,counts
+yinx2023,ORR,primary,counts,,,,,,,,,,33,36,63,88,counts
+jia2024,ORR,primary,counts,,,,,,,,,,21,32,55,86,counts
+hum2021,ORR,primary,counts,,,,,,,,,,34,39,32,43,counts
+wangj2021,ORR,primary,counts,,,,,,,,,,24,37,23,42,counts
+xiac2026,ORR,primary,counts,,,,,,,,,,29,29,25,29,counts
+rochop,AE3_ANY,primary,counts,,,,,,,,,,197,210,145,208,counts
+rochop,AE3_FEBNEUT,primary,counts,,,,,,,,,,44,210,20,208,counts
+weic2026,AE3_FEBNEUT,primary,counts,,,,,,,,,,15,84,6,44,counts
+rochop,AE3_NEUT,primary,counts,,,,,,,,,,103,210,68,208,counts
+zong2024,AE3_NEUT,primary,counts,,,,,,,,,,19,33,17,33,counts
+weic2023,AE3_NEUT,primary,counts,,,,,,,,,,20,33,19,33,counts
+gu2024,AE3_NEUT,primary,counts,,,,,,,,,,24,51,14,35,counts
+weic2026,AE3_NEUT,primary,counts,,,,,,,,,,32,84,16,44,counts
+chai2022,AE3_NEUT,narrative,counts,,,,,,,,,,9,37,4,37,largest count in one treatment period; not pooled
+chai2022,AE3_THROMB,narrative,counts,,,,,,,,,,4,37,3,37,largest count in one treatment period; not pooled
+rochop,AE3_THROMB,primary,counts,,,,,,,,,,105,210,21,208,counts
+zong2024,AE3_THROMB,primary,counts,,,,,,,,,,7,33,4,33,counts
+weic2023,AE3_THROMB,primary,counts,,,,,,,,,,8,33,7,33,counts
+gu2024,AE3_THROMB,primary,counts,,,,,,,,,,15,51,7,35,counts
+wangj2022,AE3_THROMB,primary,counts,,,,,,,,,,5,31,17,73,counts
+weic2026,AE3_THROMB,primary,counts,,,,,,,,,,13,84,5,44,counts
+wangj2021,AE3_THROMB,primary,counts,,,,,,,,,,8,37,9,42,counts
+rochop,AE3_ANEMIA,primary,counts,,,,,,,,,,98,210,36,208,counts
+zong2024,AE3_ANEMIA,primary,counts,,,,,,,,,,5,33,4,33,counts
+weic2023,AE3_ANEMIA,primary,counts,,,,,,,,,,5,33,4,33,counts
+gu2024,AE3_ANEMIA,primary,counts,,,,,,,,,,14,51,7,35,counts
+wangj2022,AE3_ANEMIA,primary,counts,,,,,,,,,,5,31,13,73,counts
+weic2026,AE3_ANEMIA,primary,counts,,,,,,,,,,8,84,5,44,counts
+wangj2021,AE3_ANEMIA,primary,counts,,,,,,,,,,9,37,10,42,counts
+weic2023,AE3_INFECT,primary,counts,,,,,,,,,,3,33,2,33,counts
+gu2024,AE3_INFECT,primary,counts,,,,,,,,,,12,51,6,35,counts
+weic2026,AE3_INFECT,primary,counts,,,,,,,,,,8,84,5,44,counts
