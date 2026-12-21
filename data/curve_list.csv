@@ -39,3 +39,11 @@ liuh2020_PFS_hdaci,liuh2020,Liu H 2020 (maintenance),NRSI,PFS,HDAC inhibitor,23
 liuh2020_PFS_control,liuh2020,Liu H 2020 (maintenance),NRSI,PFS,control,26
 liuh2020_OS_hdaci,liuh2020,Liu H 2020 (maintenance),NRSI,OS,HDAC inhibitor,23
 liuh2020_OS_control,liuh2020,Liu H 2020 (maintenance),NRSI,OS,control,26
+weic2026_PFS_hdaci,weic2026,Wei C 2026 (AC-CHOP),NRSI,PFS,HDAC inhibitor,84
+weic2026_PFS_control,weic2026,Wei C 2026 (AC-CHOP),NRSI,PFS,control,44
+weic2026_OS_hdaci,weic2026,Wei C 2026 (AC-CHOP),NRSI,OS,HDAC inhibitor,84
+weic2026_OS_control,weic2026,Wei C 2026 (AC-CHOP),NRSI,OS,control,44
+zhu2022_PFS_hdaci,zhu2022,Zhu 2022 (maintenance),NRSI,PFS,HDAC inhibitor,25
+zhu2022_PFS_control,zhu2022,Zhu 2022 (maintenance),NRSI,PFS,control,25
+zhu2022_OS_hdaci,zhu2022,Zhu 2022 (maintenance),NRSI,OS,HDAC inhibitor,25
+zhu2022_OS_control,zhu2022,Zhu 2022 (maintenance),NRSI,OS,control,25
