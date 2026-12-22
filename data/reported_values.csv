@@ -38,6 +38,8 @@ jia2024,PFS,primary,p_value,,0.31,N,44,-1,,,,,,32,,38,events counted in the data
 jia2024,OS,primary,p_value,,0.28,N,32,-1,,,,,,32,,38,events counted in the data reconstructed from the published curves
 xiac2026,PFS,primary,hazard_ratio,,,,,,0.45,0.21,0.97,N,,29,,29,"reported, univariable Cox model in 29 matched pairs"
 xiac2026,OS,primary,hazard_ratio,,,,,,0.47,0.19,1.19,N,,29,,29,"reported, univariable Cox model in 29 matched pairs"
+fuj2018,OS,primary,p_value,,0.045,N,12,-1,,,,,,16,,22,reported deaths
+fuj2018,PFS,primary,p_value,,0.039,N,19,-1,,,,,,16,,22,events taken as half of each arm
 rochop,CR,primary,counts,,,,,,,,,,87,211,78,210,counts
 zong2024,CR,primary,counts,,,,,,,,,,24,33,14,33,counts
 weic2023,CR,primary,counts,,,,,,,,,,18,32,8,31,counts
@@ -51,6 +53,7 @@ hum2021,CR,primary,counts,,,,,,,,,,24,39,18,43,counts
 chai2022,CR,primary,counts,,,,,,,,,,31,37,29,37,counts
 wangj2021,CR,primary,counts,,,,,,,,,,7,37,7,42,counts
 jia2024,CR,primary,counts,,,,,,,,,,7,32,25,86,counts
+fuj2018,CR,primary,counts,,,,,,,,,,6,16,5,22,counts
 gu2024,CR,overlap,counts,,,,,,,,,,31,51,15,35,counts
 rochop,ORR,primary,counts,,,,,,,,,,133,211,127,210,counts
 chai2022,ORR,primary,counts,,,,,,,,,,32,37,29,37,counts
@@ -67,6 +70,9 @@ jia2024,ORR,primary,counts,,,,,,,,,,21,32,55,86,counts
 hum2021,ORR,primary,counts,,,,,,,,,,34,39,32,43,counts
 wangj2021,ORR,primary,counts,,,,,,,,,,24,37,23,42,counts
 xiac2026,ORR,primary,counts,,,,,,,,,,29,29,25,29,counts
+fuj2018,ORR,primary,counts,,,,,,,,,,11,16,6,22,counts
+zhangm2020,ORR,primary,counts,,,,,,,,,,17,20,11,20,counts
+zhangh2019,ORR,primary,counts,,,,,,,,,,12,15,6,15,counts
 rochop,AE3_ANY,primary,counts,,,,,,,,,,197,210,145,208,counts
 rochop,AE3_FEBNEUT,primary,counts,,,,,,,,,,44,210,20,208,counts
 weic2026,AE3_FEBNEUT,primary,counts,,,,,,,,,,15,84,6,44,counts

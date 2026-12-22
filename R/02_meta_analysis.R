@@ -21,9 +21,10 @@ note <- function(o, des, analysis, k, p, tau2 = NA, I2 = NA, interval = "")
     tau2 = tau2, I2 = I2, p = p, interval = interval, studies = "")
 
 sensitivity <- list(
-  "excluding critical risk of bias" = function(d) d$risk_of_bias != "Critical",
+  "excluding critical (ROBINS-I) or high (RoB 2) risk of bias" = function(d) !d$risk_of_bias %in% c("Critical", "High"),
   "excluding historical controls" = function(d) d$control != "historical",
-  "excluding conference abstracts" = function(d) d$conference_abstract != "Y",
+  "excluding conference abstracts and reports available only as abstracts" =
+    function(d) d$conference_abstract != "Y" & d$abstract_only != "Y",
   "excluding studies conducted only in China" = function(d) d$region != "China",
   "excluding non-English reports" = function(d) d$non_english != "Y",
   "restricted to add-on designs (identical backbone)" = function(d) d$add_on_design == "Y",
